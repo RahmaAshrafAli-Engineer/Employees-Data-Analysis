@@ -1,0 +1,101 @@
+Employee_ID,Name,Department,Age,Salary,Experience_Years,City
+101,Youssef,Marketing,43.0,13637.0,,Alexandria
+102,,Customer Service,45.0,8199.0,12.0,Giza
+103,Heba,HR,30.0,12445.0,,
+104,Laila,Marketing,41.0,6557.0,3.0,
+105,Hassan,IT,38.0,9592.0,12.0,Giza
+106,Esraa,HR,38.0,4098.0,19.0,Tanta
+107,,,41.0,,0.0,Giza
+108,Aya,Customer Service,33.0,6961.0,7.0,Cairo
+109,Laila,,28.0,8973.0,,Cairo
+110,Laila,Sales,23.0,8433.0,15.0,
+111,Esraa,Finance,,6869.0,13.0,Port Said
+112,Omar,Marketing,38.0,4956.0,11.0,
+113,Hassan,,26.0,12352.0,18.0,Giza
+114,Mona,Finance,38.0,9699.0,14.0,Alexandria
+115,Esraa,Finance,45.0,10944.0,1.0,Giza
+116,Sara,,38.0,,,Ismailia
+117,Mahmoud,Finance,38.0,13492.0,18.0,Cairo
+118,Nour,Sales,23.0,,16.0,Port Said
+119,Sara,Customer Service,23.0,7987.0,19.0,Aswan
+120,Esraa,Operations,,13719.0,,Port Said
+121,Ahmed,Finance,44.0,10015.0,5.0,Port Said
+122,,HR,26.0,5218.0,14.0,Port Said
+123,Mahmoud,Sales,22.0,8496.0,10.0,Alexandria
+124,Tamer,IT,22.0,8735.0,4.0,Giza
+125,Karim,Customer Service,40.0,,0.0,Luxor
+126,Nada,Customer Service,23.0,8555.0,7.0,Ismailia
+127,Heba,Operations,42.0,13146.0,20.0,Mansoura
+128,,Customer Service,33.0,12050.0,,Port Said
+129,Aya,,,,11.0,Tanta
+130,,HR,44.0,,4.0,Alexandria
+131,Amr,Customer Service,,10893.0,6.0,Aswan
+132,Mona,Customer Service,44.0,,3.0,Mansoura
+133,Ali,IT,,7436.0,5.0,Luxor
+134,Aya,IT,45.0,12754.0,12.0,Tanta
+135,Youssef,,38.0,,19.0,Luxor
+136,Esraa,,27.0,9895.0,14.0,Mansoura
+137,Mariam,Finance,,7354.0,2.0,Port Said
+138,Youssef,Customer Service,26.0,4225.0,7.0,Tanta
+139,Hossam,Customer Service,,8893.0,19.0,Luxor
+140,,HR,23.0,11022.0,15.0,Aswan
+141,Mostafa,,27.0,13151.0,12.0,Giza
+142,Hossam,,43.0,9600.0,17.0,Cairo
+143,,Marketing,32.0,,9.0,Giza
+144,Esraa,Operations,37.0,13007.0,18.0,Mansoura
+145,Sara,Sales,37.0,11683.0,16.0,
+146,,Customer Service,22.0,8642.0,,Cairo
+147,Heba,Customer Service,30.0,11679.0,4.0,Ismailia
+148,Youssef,Sales,27.0,12208.0,20.0,Aswan
+149,Mahmoud,Customer Service,37.0,11339.0,,Ismailia
+150,Hassan,Finance,24.0,13435.0,,
+151,Heba,Sales,41.0,6205.0,20.0,Cairo
+152,,,25.0,14716.0,0.0,Ismailia
+153,Mostafa,Sales,40.0,5069.0,0.0,Ismailia
+154,Tamer,Customer Service,24.0,7444.0,14.0,Luxor
+155,Omar,Finance,40.0,14757.0,1.0,Giza
+156,Hossam,Finance,41.0,5060.0,15.0,Luxor
+157,Hassan,Operations,28.0,6327.0,,Cairo
+158,Omar,Marketing,41.0,7420.0,12.0,
+159,,IT,30.0,4301.0,20.0,
+160,Nour,,,4606.0,0.0,Luxor
+161,Karim,Sales,29.0,7170.0,15.0,Suez
+162,Omar,Operations,28.0,4699.0,6.0,
+163,Hossam,HR,39.0,9088.0,4.0,Cairo
+164,,Sales,,13331.0,2.0,Mansoura
+165,Sara,Operations,,4190.0,11.0,Luxor
+166,Karim,,32.0,14492.0,15.0,Giza
+167,Omar,Marketing,39.0,4980.0,18.0,
+168,Mostafa,Marketing,44.0,,,Ismailia
+169,,Marketing,31.0,10102.0,13.0,
+170,Heba,Marketing,24.0,5184.0,4.0,
+171,Hassan,Operations,28.0,7327.0,14.0,Port Said
+172,Mostafa,Operations,37.0,7394.0,16.0,Tanta
+173,,Finance,37.0,12319.0,13.0,
+174,Esraa,IT,,14257.0,19.0,Giza
+175,Nada,Customer Service,38.0,5816.0,,
+176,Salma,Marketing,23.0,9854.0,11.0,Mansoura
+177,Hossam,HR,22.0,,15.0,Tanta
+178,Heba,Customer Service,37.0,,15.0,Mansoura
+179,Esraa,Operations,33.0,9442.0,20.0,Tanta
+180,Salma,HR,26.0,5895.0,6.0,Ismailia
+181,Mariam,,26.0,6733.0,3.0,Luxor
+182,Heba,HR,44.0,7863.0,0.0,Ismailia
+183,Salma,Finance,,11455.0,4.0,Tanta
+184,Ahmed,Operations,30.0,8014.0,9.0,Port Said
+185,Youssef,HR,24.0,,4.0,Port Said
+186,Mariam,Marketing,,7009.0,3.0,Ismailia
+187,Ahmed,Sales,37.0,11806.0,,Port Said
+188,Mahmoud,,37.0,4154.0,19.0,Tanta
+189,Hassan,Finance,24.0,,9.0,Giza
+190,Laila,Customer Service,41.0,,18.0,Ismailia
+191,Aya,,45.0,4784.0,,Alexandria
+192,Tamer,Finance,43.0,12096.0,4.0,Luxor
+193,Hassan,HR,,11560.0,,Port Said
+194,Mona,Operations,22.0,11343.0,3.0,Port Said
+195,Mona,Sales,45.0,11206.0,15.0,Cairo
+196,Ahmed,HR,41.0,9596.0,15.0,Suez
+197,Ali,Finance,,9801.0,1.0,Ismailia
+198,,IT,38.0,6806.0,16.0,
+199,,Marketing,29.0,4537.0,19.0,Port Said
+200,Mariam,Customer Service,25.0,9986.0,11.0,Luxor
